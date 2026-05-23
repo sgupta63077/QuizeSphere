@@ -1,0 +1,19 @@
+# Dependency folders
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Local environment variables
+.env
+server/.env
+
+# Production builds
+dist/
+client/dist/
+
+# System / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
